@@ -1,114 +1,136 @@
-<!--
-  Dibyasachi Mohanty, GitHub profile README
-  Artwork: /assets (self-contained SVG, no third-party image services)
-  assets/year.svg is redrawn daily by .github/workflows/update-stats.yml
-  Lettering: EMS Allure and Anek Latin (SIL OFL 1.1). Tool icons: Simple Icons (CC0).
--->
+<a href="https://dibyasachimohanty.vercel.app/"><img width="100%" alt="$ whoami: Dibyasachi Mohanty, full stack developer. $ ls ~/good-at: payments, auth, role-based access, dashboards. $ git status: on branch main, open to freelance work." src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=900&pause=250&color=7EE787&background=0D1117&vCenter=true&multiline=true&repeat=false&width=720&height=162&lines=%C2%A0$+whoami;%C2%A0Dibyasachi+Mohanty,+full+stack+developer;%C2%A0$+ls+~/good-at;%C2%A0payments+auth+role-based-access+dashboards;%C2%A0$+git+status;%C2%A0On+branch+main.+Open+to+freelance+work." /></a>
  
-<a href="https://dibyasachimohanty.vercel.app/"><img src="./assets/hero.svg" width="100%" alt="Dibyasachi Mohanty. Full stack developer in Cuttack, India. I build the whole run, from the button you press to the row it writes." /></a>
+![Status: open to freelance](https://img.shields.io/badge/status-open_to_freelance-2ea043?style=flat-square&labelColor=24292f)
+![Projects: 50+ delivered](https://img.shields.io/badge/projects-50+_delivered-1f6feb?style=flat-square&labelColor=24292f)
+![Experience: 3+ years](https://img.shields.io/badge/experience-3+_years-8957e5?style=flat-square&labelColor=24292f)
+![Replies: within 24h](https://img.shields.io/badge/replies-within_24h-bf8700?style=flat-square&labelColor=24292f)
  
-I'm a full stack developer at **Ultraconic Technologies**, with 50+ projects delivered in 3+ years. I like the messy parts: payments, auth, role-based access, and dashboards that hold real data.
+I build web apps end to end, from the database schema to the interface people click on. Right now I do that at **Ultraconic Technologies**, and I take on freelance projects too.
  
-Cuttack, where I'm based, is known for *tarakasi* (ତାରକସି): silver filigree made by bending fine wire and joining it by hand. Full stack work feels close to that, so this page is drawn in it. Each ornament below is built from the real numbers in its project.
+## `$ cat about.ts`
  
-<a href="https://dibyasachimohanty.vercel.app/#contact"><img src="./assets/btn-start.svg" height="42" alt="Start a project" /></a>
-<a href="https://dibyasachimohanty.vercel.app/Dibyasachi-Mohanty-Resume.pdf"><img src="./assets/btn-resume.svg" height="42" alt="Résumé (PDF)" /></a>
+```ts
+const dibyasachi: Developer = {
+  role: "Full Stack Developer",
+  company: "Ultraconic Technologies",
+  location: "Cuttack, Odisha, India",
+  education: "MCA, IPSAR Cuttack",
+  enjoys: ["payments", "auth", "role-based access"],
+  askMeAbout: ["React architecture", "REST API design"],
+  openTo: ["freelance", "consulting"],
+};
+```
  
-[Portfolio](https://dibyasachimohanty.vercel.app/) &nbsp; [LinkedIn](https://www.linkedin.com/in/dibyasachi-mohanty-b65575211/) &nbsp; [X](https://x.com/Dibya__Indian) &nbsp; [Instagram](https://www.instagram.com/dibyasachi__mohanty/)
+## `$ ls stack/`
  
-## Selected work
+<table>
+<tr>
+<td><code>interface</code></td>
+<td><img height="40" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Redux, Vite, Tauri" src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,vite,tauri" /></td>
+</tr>
+<tr>
+<td><code>server</code></td>
+<td><img height="40" alt="Node.js, Express, Django, Python, GraphQL, Prisma" src="https://skillicons.dev/icons?i=nodejs,express,django,py,graphql,prisma" /></td>
+</tr>
+<tr>
+<td><code>data</code></td>
+<td><img height="40" alt="MySQL, PostgreSQL, MongoDB, Redis" src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis" /></td>
+</tr>
+<tr>
+<td><code>tools</code></td>
+<td><img height="40" alt="Docker, AWS, Vercel, Git, GitHub Actions, Figma, WordPress, VS Code" src="https://skillicons.dev/icons?i=docker,aws,vercel,git,githubactions,figma,wordpress,vscode" /></td>
+</tr>
+</table>
+ 
+## `$ ls projects/`
  
 <table>
 <tr>
 <td width="50%" valign="top">
  
-<a href="https://dibyasachimohanty.vercel.app/projects/government-dms"><img src="./assets/piece-edms.svg" width="100%" alt="Silver filigree rosette with 7 petals, 46 beads and 90 rim grains" /></a>
+### [e-dms](https://dibyasachimohanty.vercel.app/projects/government-dms)
  
-### e-DMS
+Government records system. Takes a paper file to a searchable entry and logs every change and view.
  
-Takes government records from paper file to searchable entry, and logs every change and every view along the way.
+<code>7&nbsp;workflow&nbsp;stages</code> <code>46&nbsp;permissions</code> <code>90&nbsp;API&nbsp;tests</code>
  
-*7 petals for the workflow stages, 46 beads for the permissions, 90 rim grains for the API tests.*
+<img height="30" alt="Tauri, React, TypeScript, Django, MySQL" src="https://skillicons.dev/icons?i=tauri,react,ts,django,mysql" />
  
-Tauri 2, React 19, TypeScript, Django REST Framework, MySQL
- 
-**[Read the case study](https://dibyasachimohanty.vercel.app/projects/government-dms)**
+[Case study](https://dibyasachimohanty.vercel.app/projects/government-dms)
  
 </td>
 <td width="50%" valign="top">
  
-<a href="https://dibyasachimohanty.vercel.app/projects/paygate"><img src="./assets/piece-paygate.svg" width="100%" alt="Silver filigree coin with 4 petals, 5 centre seeds and 15 rim beads" /></a>
+### [paygate](https://dibyasachimohanty.vercel.app/projects/paygate)
  
-### Paygate
+UPI payment gateway. Merchants clear KYC, collect by QR, and track settlements and payouts.
  
-A UPI payment gateway: merchants sign up, clear KYC, collect by QR or hosted page, and track settlements and payouts.
+<code>4&nbsp;UPI&nbsp;providers</code> <code>5-step&nbsp;KYC</code> <code>15&nbsp;MySQL&nbsp;tables</code>
  
-*4 petals for the UPI providers, 5 seeds for the KYC steps, 15 rim beads for the MySQL tables.*
+<img height="30" alt="React, Vite, Tailwind CSS, Node.js, Express, MySQL" src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,mysql" />
  
-React 19, Vite 8, Tailwind CSS 4, Node.js, Express 5, MySQL
- 
-**[Read the case study](https://dibyasachimohanty.vercel.app/projects/paygate)**
+[Case study](https://dibyasachimohanty.vercel.app/projects/paygate)
  
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
  
-<a href="https://amamana.in"><img src="./assets/piece-ama-mana.svg" width="100%" alt="Silver filigree lotus with 4 tiers of petals under an arc of 36 beads" /></a>
+### [ama-mana](https://amamana.in)
  
-### Ama-Mana
+Campus mental health platform. Students log their mood, book a counsellor, or press SOS.
  
-Campus mental health support on web and mobile. Students log their mood, book a counsellor, or press SOS.
+<code>web&nbsp;+&nbsp;mobile</code> <code>4&nbsp;user&nbsp;roles</code> <code>36&nbsp;API&nbsp;calls</code>
  
-*4 tiers of petals for the user roles, 36 beads for the API calls.*
+<img height="30" alt="React, Next.js, Django, MySQL" src="https://skillicons.dev/icons?i=react,nextjs,django,mysql" />
  
-React Native, Next.js 15, React 19, Django 6, MySQL
- 
-**[Visit amamana.in](https://amamana.in)** &nbsp; [Case study](https://dibyasachimohanty.vercel.app/projects/ama-mana)
+[Live site](https://amamana.in) &nbsp; [Case study](https://dibyasachimohanty.vercel.app/projects/ama-mana)
  
 </td>
 <td width="50%" valign="top">
  
-<a href="http://shreeraghunath.in"><img src="./assets/piece-jewellery.svg" width="100%" alt="Silver filigree jhumka earring with 3 tiers and 10 drops" /></a>
+### [shree-raghunath-jewellery](http://shreeraghunath.in)
  
-### Shree Raghunath Jewellery
+Catalogue site, admin CMS and API, so a jeweller can update collections without touching code.
  
-A catalogue site, an admin CMS and an API, so a jeweller can update collections without touching code.
+<code>site&nbsp;+&nbsp;CMS&nbsp;+&nbsp;API</code> <code>health-checked&nbsp;deploys</code>
  
-*3 tiers for the site, CMS and API, 10 drops for the photos each product can hold.*
+<img height="30" alt="Next.js, Django, Python, MySQL, GitHub Actions" src="https://skillicons.dev/icons?i=nextjs,django,py,mysql,githubactions" />
  
-Next.js, Django REST Framework, MySQL, GitHub Actions
- 
-**[Visit shreeraghunath.in](http://shreeraghunath.in)** &nbsp; [Case study](https://dibyasachimohanty.vercel.app/projects/shree-raghunath-jewellery)
+[Live site](http://shreeraghunath.in) &nbsp; [Case study](https://dibyasachimohanty.vercel.app/projects/shree-raghunath-jewellery)
  
 </td>
 </tr>
 </table>
  
-Also built: [LMIS](https://dibyasachimohanty.vercel.app/projects/lmis), a desktop app that runs a clinical lab; [Dancika CRM](https://dibyasachimohanty.vercel.app/projects/dancika-crm), for attendance, leave, leads and reports; and [SS Labs Shop](https://dibyasachimohanty.vercel.app/projects/ss-labs-shop), a storefront in plain HTML, CSS and JavaScript. [See every case study](https://dibyasachimohanty.vercel.app/#all-projects).
+More: [lmis](https://dibyasachimohanty.vercel.app/projects/lmis) (clinical lab desktop app), [dancika-crm](https://dibyasachimohanty.vercel.app/projects/dancika-crm) (attendance, leave, leads, reports), [ss-labs-shop](https://dibyasachimohanty.vercel.app/projects/ss-labs-shop) (storefront in plain HTML, CSS and JS), and [the rest of the case studies](https://dibyasachimohanty.vercel.app/#all-projects).
  
-## What I work with
+## `$ cat paygate/payment-flow`
  
-<img src="./assets/stack.svg" width="100%" alt="A four-strand silver necklace whose charms are the tools listed in the table below" />
+```mermaid
+%%{init: {"sequence": {"mirrorActors": false}}}%%
+sequenceDiagram
+    participant M as Merchant
+    participant P as Paygate API
+    participant U as UPI provider
+    participant C as Customer
+    M->>P: Connect a UPI account
+    P->>C: Dynamic QR or timed payment page
+    C->>U: Pay
+    P->>U: Check transactions
+    U-->>P: Match found, or customer enters UTR
+    Note over P: Record pay-in, ledger<br/>and settlement in MySQL
+    P->>M: Webhook: payment successful
+```
  
-| | What I reach for | Where I've used it |
-| :-- | :-- | :-- |
-| **Interface** | React, Next.js, TypeScript, JavaScript, Tailwind CSS, Redux, React Native, Tauri | React in all four projects above, React Native in Ama-Mana, Tauri in e-DMS |
-| **Server** | Node.js, Express, Django, Python, GraphQL, Prisma | Express in Paygate, Django in the other three |
-| **Data** | MySQL, PostgreSQL, MongoDB, Redis | MySQL under all four |
-| **Tools** | Docker, AWS, Vercel, GitHub Actions, Figma, WordPress | GitHub Actions ships Shree Raghunath behind health checks |
+## `$ ./start-a-project.sh`
  
-## The past year
+Got a product that needs building, or one that needs rescuing? Send me a message and I'll reply within a day, on India time (GMT+5:30).
  
-One chain per week, one grain per contribution. It redraws itself every day.
+[![Start a project](https://img.shields.io/badge/Start_a_project-238636?style=for-the-badge)](https://dibyasachimohanty.vercel.app/#contact)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-24292f?style=for-the-badge&logo=whatsapp&logoColor=25D366)](https://wa.me/917008822689?text=Hi%20Dibyasachi%2C%20I%20would%20like%20to%20discuss%20a%20project.)
+[![Email](https://img.shields.io/badge/Email-24292f?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:dibyasachimohanty05@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume_PDF-24292f?style=for-the-badge)](https://dibyasachimohanty.vercel.app/Dibyasachi-Mohanty-Resume.pdf)
  
-<img src="./assets/year.svg" width="100%" alt="The past year of GitHub contributions drawn as a silver fringe, one chain per week and one grain per contribution" />
- 
-## Work with me
- 
-Got a product that needs building, or one that needs rescuing? I take on freelance and consulting work and reply within a day, on India time (GMT+5:30).
- 
-<a href="https://dibyasachimohanty.vercel.app/#contact"><img src="./assets/btn-start.svg" height="42" alt="Start a project" /></a>
-<a href="https://wa.me/917008822689?text=Hi%20Dibyasachi%2C%20I%20would%20like%20to%20discuss%20a%20project."><img src="./assets/btn-whatsapp.svg" height="42" alt="WhatsApp" /></a>
-<a href="mailto:dibyasachimohanty05@gmail.com"><img src="./assets/btn-email.svg" height="42" alt="Email" /></a>
+[Portfolio](https://dibyasachimohanty.vercel.app/) &nbsp; [LinkedIn](https://www.linkedin.com/in/dibyasachi-mohanty-b65575211/) &nbsp; [X](https://x.com/Dibya__Indian) &nbsp; [Instagram](https://www.instagram.com/dibyasachi__mohanty/)
  
