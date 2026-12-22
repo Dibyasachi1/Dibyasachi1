@@ -1,200 +1,114 @@
-<!-- ═══════════════════════════════════════════════════════════════
-     Dibyasachi Mohanty · GitHub Profile README
-     Repo: Dibyasachi1/Dibyasachi1  ·  Assets live in /assets
-     Palette: #0B1021 #38BDF8 #818CF8 #E879F9 #34D399 #C7D2FE
-═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<img src="./assets/hero-banner.svg" width="100%" alt="Dibyasachi Mohanty — Full Stack Developer" />
-
-<a href="https://dibyasachimohanty.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=640&height=44&lines=Full+Stack+Developer;React+%C2%B7+Next.js+%C2%B7+Node+%C2%B7+Django+%C2%B7+PostgreSQL;50%2B+products+shipped+for+clients" alt="Full Stack Developer · React, Next.js, Node, Django, PostgreSQL · 50+ products shipped" />
-</a>
-
-<br/>
-
-<a href="https://dibyasachimohanty.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B1021" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/dibyasachi-mohanty-b65575211/"><img src="https://img.shields.io/badge/LinkedIn-818CF8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1021" alt="LinkedIn"/></a>
-<a href="https://x.com/Dibya__Indian"><img src="https://img.shields.io/badge/X-E879F9?style=for-the-badge&logo=x&logoColor=white&labelColor=0B1021" alt="X / Twitter"/></a>
-<a href="https://www.instagram.com/dibyasachi__mohanty/"><img src="https://img.shields.io/badge/Instagram-F472B6?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0B1021" alt="Instagram"/></a>
-<a href="mailto:dibyasachimohanty05@gmail.com"><img src="https://img.shields.io/badge/Email-34D399?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1021" alt="Email"/></a>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Dibyasachi1&style=flat-square&color=38BDF8&label=profile+views" alt="Profile views"/>
-
-<br/><br/>
-
-<table>
-  <tr>
-    <td align="center" width="25%"><b>50+</b><br/><sub>PRODUCTS SHIPPED</sub></td>
-    <td align="center" width="25%"><b>&lt; 24h</b><br/><sub>RESPONSE TIME</sub></td>
-    <td align="center" width="25%"><b>IST</b><br/><sub>GMT +5:30</sub></td>
-    <td align="center" width="25%"><b>Open</b><br/><sub>FOR FREELANCE</sub></td>
-  </tr>
-</table>
-
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## 🧑‍💻 About Me
-
-I'm a full stack developer who builds production web apps end to end — from database schema and API design through to the interface people actually click on. Most of my work lives in **React, Next.js, TypeScript, Node and Django**, backed by **PostgreSQL** and **MongoDB**.
-
-- 🏢 &nbsp;Full Stack Developer at **Ultraconic Technologies**
-- 🔭 &nbsp;Currently building **Paygate**, a UPI payment gateway, and **[Ama-Mana](https://amamana.in)**, a mental health platform now live
-- 🧩 &nbsp;I like the messy parts: payments, auth, role-based access, and dashboards that hold real data
-- 💬 &nbsp;Ask me about **React architecture, REST/GraphQL API design, or shipping a product solo**
-- 📫 &nbsp;Reach me at **dibyasachimohanty05@gmail.com**
-
-<div align="center">
-
-<img src="./assets/about-card.svg" width="100%" alt="About Dibyasachi — Full Stack Developer at Ultraconic Technologies" />
-
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="right"><b>&nbsp;Frontend&nbsp;</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,redux&theme=dark" alt="React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind, Redux"/></td>
-  </tr>
-  <tr>
-    <td align="right"><b>&nbsp;Backend&nbsp;</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,graphql,prisma,django&theme=dark" alt="Node.js, Express, GraphQL, Prisma, Django"/></td>
-  </tr>
-  <tr>
-    <td align="right"><b>&nbsp;Data&nbsp;</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark" alt="PostgreSQL, MongoDB, Redis"/></td>
-  </tr>
-  <tr>
-    <td align="right"><b>&nbsp;DevOps &amp; Tools&nbsp;</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,aws,vercel,git,github,figma,wordpress,vscode&theme=dark" alt="Docker, AWS, Vercel, Git, GitHub, Figma, WordPress, VS Code"/></td>
-  </tr>
-</table>
-
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## 🚀 Featured Projects
-
+<!--
+  Dibyasachi Mohanty, GitHub profile README
+  Artwork: /assets (self-contained SVG, no third-party image services)
+  assets/year.svg is redrawn daily by .github/workflows/update-stats.yml
+  Lettering: EMS Allure and Anek Latin (SIL OFL 1.1). Tool icons: Simple Icons (CC0).
+-->
+ 
+<a href="https://dibyasachimohanty.vercel.app/"><img src="./assets/hero.svg" width="100%" alt="Dibyasachi Mohanty. Full stack developer in Cuttack, India. I build the whole run, from the button you press to the row it writes." /></a>
+ 
+I'm a full stack developer at **Ultraconic Technologies**, with 50+ projects delivered in 3+ years. I like the messy parts: payments, auth, role-based access, and dashboards that hold real data.
+ 
+Cuttack, where I'm based, is known for *tarakasi* (ତାରକସି): silver filigree made by bending fine wire and joining it by hand. Full stack work feels close to that, so this page is drawn in it. Each ornament below is built from the real numbers in its project.
+ 
+<a href="https://dibyasachimohanty.vercel.app/#contact"><img src="./assets/btn-start.svg" height="42" alt="Start a project" /></a>
+<a href="https://dibyasachimohanty.vercel.app/Dibyasachi-Mohanty-Resume.pdf"><img src="./assets/btn-resume.svg" height="42" alt="Résumé (PDF)" /></a>
+ 
+[Portfolio](https://dibyasachimohanty.vercel.app/) &nbsp; [LinkedIn](https://www.linkedin.com/in/dibyasachi-mohanty-b65575211/) &nbsp; [X](https://x.com/Dibya__Indian) &nbsp; [Instagram](https://www.instagram.com/dibyasachi__mohanty/)
+ 
+## Selected work
+ 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-<h3 align="center">💳 Paygate</h3>
-<p align="center"><sub>UPI PAYMENT GATEWAY &amp; MERCHANT PLATFORM</sub></p>
-<p align="center">Settlements, merchant onboarding and full transaction-lifecycle dashboards — built to handle real money movement.</p>
-<p align="center">
-<img src="https://img.shields.io/badge/React_19-38BDF8?style=flat-square&logo=react&logoColor=0B1021" alt="React 19"/>
-<img src="https://img.shields.io/badge/Vite-818CF8?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
-<img src="https://img.shields.io/badge/Node.js-34D399?style=flat-square&logo=nodedotjs&logoColor=0B1021" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express_5-C7D2FE?style=flat-square&logo=express&logoColor=0B1021" alt="Express 5"/>
-<img src="https://img.shields.io/badge/Tailwind_4-E879F9?style=flat-square&logo=tailwindcss&logoColor=0B1021" alt="Tailwind 4"/>
-</p>
-<p align="center"><a href="https://dibyasachimohanty.vercel.app/projects/paygate"><b>Read the case study →</b></a></p>
-
+ 
+<a href="https://dibyasachimohanty.vercel.app/projects/government-dms"><img src="./assets/piece-edms.svg" width="100%" alt="Silver filigree rosette with 7 petals, 46 beads and 90 rim grains" /></a>
+ 
+### e-DMS
+ 
+Takes government records from paper file to searchable entry, and logs every change and every view along the way.
+ 
+*7 petals for the workflow stages, 46 beads for the permissions, 90 rim grains for the API tests.*
+ 
+Tauri 2, React 19, TypeScript, Django REST Framework, MySQL
+ 
+**[Read the case study](https://dibyasachimohanty.vercel.app/projects/government-dms)**
+ 
 </td>
 <td width="50%" valign="top">
-
-<h3 align="center">🧠 Ama-Mana</h3>
-<p align="center"><sub>MENTAL HEALTH &amp; WELLNESS PLATFORM</sub></p>
-<p align="center">Connects students, therapists and institutions across web and mobile. <b>Live at <a href="https://amamana.in">amamana.in</a>.</b></p>
-<p align="center">
-<img src="https://img.shields.io/badge/React_19-38BDF8?style=flat-square&logo=react&logoColor=0B1021" alt="React 19"/>
-<img src="https://img.shields.io/badge/React_Native-818CF8?style=flat-square&logo=react&logoColor=white" alt="React Native"/>
-<img src="https://img.shields.io/badge/TypeScript-C7D2FE?style=flat-square&logo=typescript&logoColor=0B1021" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/Django_6-34D399?style=flat-square&logo=django&logoColor=0B1021" alt="Django 6"/>
-</p>
-<p align="center"><a href="https://amamana.in"><b>Visit the live site →</b></a></p>
-
+ 
+<a href="https://dibyasachimohanty.vercel.app/projects/paygate"><img src="./assets/piece-paygate.svg" width="100%" alt="Silver filigree coin with 4 petals, 5 centre seeds and 15 rim beads" /></a>
+ 
+### Paygate
+ 
+A UPI payment gateway: merchants sign up, clear KYC, collect by QR or hosted page, and track settlements and payouts.
+ 
+*4 petals for the UPI providers, 5 seeds for the KYC steps, 15 rim beads for the MySQL tables.*
+ 
+React 19, Vite 8, Tailwind CSS 4, Node.js, Express 5, MySQL
+ 
+**[Read the case study](https://dibyasachimohanty.vercel.app/projects/paygate)**
+ 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-<h3 align="center">🏢 Company CRM</h3>
-<p align="center"><sub>INTERNAL OPERATIONS PORTAL</sub></p>
-<p align="center">Leads, clients, tasks and follow-ups in one place, with role-based access for every team.</p>
-<p align="center">
-<img src="https://img.shields.io/badge/React-38BDF8?style=flat-square&logo=react&logoColor=0B1021" alt="React"/>
-<img src="https://img.shields.io/badge/TypeScript-C7D2FE?style=flat-square&logo=typescript&logoColor=0B1021" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/Node.js-34D399?style=flat-square&logo=nodedotjs&logoColor=0B1021" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-818CF8?style=flat-square&logo=express&logoColor=white" alt="Express"/>
-</p>
-<p align="center"><a href="https://dibyasachimohanty.vercel.app/projects/company-crm"><b>Read the case study →</b></a></p>
-
+ 
+<a href="https://amamana.in"><img src="./assets/piece-ama-mana.svg" width="100%" alt="Silver filigree lotus with 4 tiers of petals under an arc of 36 beads" /></a>
+ 
+### Ama-Mana
+ 
+Campus mental health support on web and mobile. Students log their mood, book a counsellor, or press SOS.
+ 
+*4 tiers of petals for the user roles, 36 beads for the API calls.*
+ 
+React Native, Next.js 15, React 19, Django 6, MySQL
+ 
+**[Visit amamana.in](https://amamana.in)** &nbsp; [Case study](https://dibyasachimohanty.vercel.app/projects/ama-mana)
+ 
 </td>
 <td width="50%" valign="top">
-
-<h3 align="center">🛒 SS Labs Shop</h3>
-<p align="center"><sub>E-COMMERCE STOREFRONT</sub></p>
-<p align="center">Catalog, cart, wishlist and checkout across six categories — no framework, just fundamentals.</p>
-<p align="center">
-<img src="https://img.shields.io/badge/HTML5-E879F9?style=flat-square&logo=html5&logoColor=0B1021" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-38BDF8?style=flat-square&logo=css3&logoColor=0B1021" alt="CSS3"/>
-<img src="https://img.shields.io/badge/JavaScript-C7D2FE?style=flat-square&logo=javascript&logoColor=0B1021" alt="JavaScript"/>
-</p>
-<p align="center"><a href="https://dibyasachimohanty.vercel.app/projects/ss-labs-shop"><b>Read the case study →</b></a></p>
-
+ 
+<a href="http://shreeraghunath.in"><img src="./assets/piece-jewellery.svg" width="100%" alt="Silver filigree jhumka earring with 3 tiers and 10 drops" /></a>
+ 
+### Shree Raghunath Jewellery
+ 
+A catalogue site, an admin CMS and an API, so a jeweller can update collections without touching code.
+ 
+*3 tiers for the site, CMS and API, 10 drops for the photos each product can hold.*
+ 
+Next.js, Django REST Framework, MySQL, GitHub Actions
+ 
+**[Visit shreeraghunath.in](http://shreeraghunath.in)** &nbsp; [Case study](https://dibyasachimohanty.vercel.app/projects/shree-raghunath-jewellery)
+ 
 </td>
 </tr>
 </table>
-
-<div align="center">
-
-<a href="https://dibyasachimohanty.vercel.app/#projects"><img src="https://img.shields.io/badge/Browse%20all%2050%2B%20case%20studies-0B1021?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Browse all case studies"/></a>
-
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="./assets/github-stats.svg" alt="GitHub stats"/>
-&nbsp;&nbsp;
-<img height="170" src="./assets/top-langs.svg" alt="Top languages"/>
-
-<br/><br/>
-
-<img height="170" src="https://streak-stats.demolab.com?user=Dibyasachi1&hide_border=true&background=0B1021&ring=38BDF8&fire=E879F9&currStreakLabel=818CF8&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C7D2FE&dates=64748B" alt="GitHub streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dibyasachi1&bg_color=0B1021&color=C7D2FE&line=38BDF8&point=E879F9&area=true&area_color=1E2A52&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution graph"/>
-
-<br/>
-
-<img src="./assets/github-trophies.svg" alt="GitHub trophies"/>
-
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## 🤝 Let's Build Something
-
-<div align="center">
-
-<p>Got a product that needs building — or one that needs rescuing?<br/>I take on freelance projects and consulting work, and I reply within a day.</p>
-
-<a href="https://dibyasachimohanty.vercel.app/#contact"><img src="https://img.shields.io/badge/Start%20a%20project-38BDF8?style=for-the-badge&logoColor=0B1021&labelColor=0B1021" alt="Start a project"/></a>
-<a href="https://wa.me/917008822689?text=Hi%20Dibyasachi%2C%20I%20would%20like%20to%20discuss%20a%20project."><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0B1021" alt="WhatsApp"/></a>
-<a href="mailto:dibyasachimohanty05@gmail.com"><img src="https://img.shields.io/badge/Email-34D399?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1021" alt="Email"/></a>
-
-<br/><br/>
-
-<img src="./assets/footer-wave.svg" width="100%" alt="Thanks for stopping by!" />
-
-<sub>⭐ If anything here was useful, a star costs nothing and means a lot.</sub>
-
-</div>
+ 
+Also built: [LMIS](https://dibyasachimohanty.vercel.app/projects/lmis), a desktop app that runs a clinical lab; [Dancika CRM](https://dibyasachimohanty.vercel.app/projects/dancika-crm), for attendance, leave, leads and reports; and [SS Labs Shop](https://dibyasachimohanty.vercel.app/projects/ss-labs-shop), a storefront in plain HTML, CSS and JavaScript. [See every case study](https://dibyasachimohanty.vercel.app/#all-projects).
+ 
+## What I work with
+ 
+<img src="./assets/stack.svg" width="100%" alt="A four-strand silver necklace whose charms are the tools listed in the table below" />
+ 
+| | What I reach for | Where I've used it |
+| :-- | :-- | :-- |
+| **Interface** | React, Next.js, TypeScript, JavaScript, Tailwind CSS, Redux, React Native, Tauri | React in all four projects above, React Native in Ama-Mana, Tauri in e-DMS |
+| **Server** | Node.js, Express, Django, Python, GraphQL, Prisma | Express in Paygate, Django in the other three |
+| **Data** | MySQL, PostgreSQL, MongoDB, Redis | MySQL under all four |
+| **Tools** | Docker, AWS, Vercel, GitHub Actions, Figma, WordPress | GitHub Actions ships Shree Raghunath behind health checks |
+ 
+## The past year
+ 
+One chain per week, one grain per contribution. It redraws itself every day.
+ 
+<img src="./assets/year.svg" width="100%" alt="The past year of GitHub contributions drawn as a silver fringe, one chain per week and one grain per contribution" />
+ 
+## Work with me
+ 
+Got a product that needs building, or one that needs rescuing? I take on freelance and consulting work and reply within a day, on India time (GMT+5:30).
+ 
+<a href="https://dibyasachimohanty.vercel.app/#contact"><img src="./assets/btn-start.svg" height="42" alt="Start a project" /></a>
+<a href="https://wa.me/917008822689?text=Hi%20Dibyasachi%2C%20I%20would%20like%20to%20discuss%20a%20project."><img src="./assets/btn-whatsapp.svg" height="42" alt="WhatsApp" /></a>
+<a href="mailto:dibyasachimohanty05@gmail.com"><img src="./assets/btn-email.svg" height="42" alt="Email" /></a>
+ 
